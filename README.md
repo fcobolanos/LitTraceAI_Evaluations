@@ -1,113 +1,217 @@
-# A Research Agenda for AI-Assisted Literature Reviews
+# A Preliminary Research Agenda for AI-Assisted Literature Review
 
-This repository presents a research agenda for AI-assisted literature review (AILR), informed by an expert evaluation of **LitTraceAI** (Literature Traceability using Artificial Intelligence). LitTraceAI drafts literature review sections from researcher-selected papers and lets researchers inspect the evidence behind generated claims. [Explore the LitTraceAI implementation](https://github.com/fcobolanos/LitTraceAI_Implementation/tree/main).
+<p align="center">
+<a href="https://github.com/fcobolanos/LitTraceAI_Implementation"><img alt="LitTraceAI Implementation" src="https://img.shields.io/badge/LitTraceAI_Implementation-2563eb?style=for-the-badge"></a>
+<a href="#-expert-feedback"><img alt="Expert Feedback" src="https://img.shields.io/badge/Expert_Feedback-475569?style=for-the-badge"></a>
+<a href="#-preliminary-research-agenda"><img alt="Research Agenda" src="https://img.shields.io/badge/Research_Agenda-475569?style=for-the-badge"></a>
+<a href="./Guidance%20Resources/Checklist_Guidance_for_AI-Assisted_Literature_Review_Tools.xlsx"><img alt="Design Guidance" src="https://img.shields.io/badge/Design_Guidance-475569?style=for-the-badge"></a>
+</p>
 
-## 📖 Overview
+This repository presents a preliminary research agenda for advancing AI-Assisted Literature Review (AILR) tools. The agenda is informed by an expert evaluation of LitTraceAI (Literature Traceability using Artificial Intelligence), a research prototype developed to operationalise a proposed architecture for AI-assisted literature review, and by the broader scientific literature.
 
-The study combined expert ratings and qualitative explanations to examine how different AI-assisted approaches performed, what experts considered a high-quality literature review, and how LitTraceAI could support scholarly work. **Twenty-six experienced researchers contributed 27 evaluations**, each working with papers from an established area of expertise. Ratings were analysed descriptively and explanations were examined using reflexive thematic analysis.
+The empirical foundation draws on two complementary stages of the evaluation. **Step 1 (Evaluation Session)** examined the quality of AI-generated literature review sections through comparative assessments and predefined quality criteria. **Step 2 (Open Discussion)** explored experts' perspectives on LitTraceAI's capabilities, limitations, potential uses, and opportunities for improvement.
 
-## 🔄 Expert Evaluation Protocol
+Together, these findings provide an empirical basis for identifying technical, methodological, Human–AI, and ethical considerations relevant to the future development and evaluation of AILR tools. The proposed agenda identifies eight research areas and is accompanied by a practical design guidance checklist. It is intended as a starting point for further investigation rather than an exhaustive or definitive framework.
 
-The protocol used a **convergent mixed-methods design**, combining quantitative ratings with qualitative rationales and open-ended responses. Ratings were analysed descriptively, and reflexive thematic analysis was used to examine experts’ rationales and discussion responses. Step 0 took place before the live session. Experts took about 60 minutes on average to read the three reviews in the pilot. Steps 1 and 2 took place live online and averaged 133.3 minutes combined (about 94 minutes for the evaluation and 39.4 minutes for the open discussion).
+## 📖 Repository Organisation
 
-![Expert evaluation protocol showing paper collection, the evaluation session, and open discussion](./images/Evaluation_Protocol.png)
+The repository is organised into the following sections.
 
-### Step 0 · Paper Collection
+| Section | Description |
+|---|---|
+| [Overview](#-overview) | Introduces the empirical and conceptual foundations of the research agenda. |
+| [Evaluation Session Results](#-evaluation-session-results) | Directs readers to the comparative evaluation and quality criteria findings documented in the LitTraceAI Implementation repository. |
+| [Expert Feedback](#-expert-feedback) | Presents the findings from the Open Discussion, including perceived value, strengths, weaknesses, improvement opportunities, and broader concerns. |
+| [Preliminary Research Agenda](#-preliminary-research-agenda) | Describes eight proposed areas for advancing AI-assisted literature review tools. |
+| [Design Guidance Checklist](#-design-guidance-checklist) | Provides practical considerations derived from the research agenda. |
+| [Repository Materials](#-repository-materials) | Identifies supporting analyses and resources. |
 
-Each expert supplied papers from their research area. The same papers were used to generate three reviews: ChatGPT (baseline), partial LitTraceAI (without sentence-level rhetorical roles), and full LitTraceAI (with those roles).
+## 🔍 Overview
 
-The three outputs were labelled A, B, and C and sent to the expert for advance reading.
+The proposed research agenda builds on an expert evaluation involving **26 experienced researchers who contributed 27 evaluations** of AI-generated literature review sections.
 
-### Step 1 · Evaluation Session
+The evaluation followed a convergent mixed-methods design. It combined quantitative ratings, qualitative explanations, and open-ended responses to examine the perceived quality of generated literature reviews and experts' broader perspectives on AI-assisted literature review tools.
 
-The background questions and blind evaluation averaged **58.6 minutes combined**. The detailed evaluation averaged **35.3 minutes**.
+Two stages of the evaluation informed the research agenda:
 
-**1.1 Expert Background and Scientific-Writing Practices.** Experts reported their research experience, discipline, peer-reviewed publication record, familiarity with writing or evaluating literature reviews, and English reading and writing proficiency. Open-ended questions asked which AI and non-AI tools they used for scientific writing and which tasks they used generative AI for, such as drafting, translation, and editing.
+- **Step 1 — Evaluation Session:** Experts evaluated literature review sections generated by different AI-assisted approaches and examined the full LitTraceAI output against predefined quality criteria.
+- **Step 2 — Open Discussion:** Experts discussed LitTraceAI's distinctive capabilities, potential applications, limitations, strengths, and possible improvements.
 
-**1.2 Blind Evaluation of Three Anonymised Reviews.** Experts assessed each review independently against the standard of a high-quality literature review section written by a skilled researcher. They rated its overall quality on a five-point scale from Very Poor to Excellent and explained each rating. System identities and evidence-inspection features were hidden so experts could focus on the text.
+The evaluation findings were considered alongside the broader literature to identify research directions extending beyond LitTraceAI to the design, evaluation, and responsible use of AILR tools.
 
-**1.3 Detailed Evaluation of Full LitTraceAI Output.** Experts knew they were evaluating the full pipeline and used the interactive interface, which showed sentence-level provenance, citation-support assessments, and how source material had been transformed. They rated each generated heading–description pair for representativeness on a five-point scale, explained their ratings, and suggested any missing subtopics. Each expert then chose one representative or particularly relevant section and rated its structure and logical flow, critical analysis, and coverage, with an explanation for each rating.
+## 📊 Evaluation Session Results
 
-### Step 2 · Open Discussion
+Step 1 examined the quality of literature review sections generated through different AI-assisted approaches.
 
-A semi-structured discussion explored LitTraceAI’s strengths, limitations, potential uses, and opportunities for improvement.
+The evaluation included a blind comparison of three anonymised literature reviews generated using ChatGPT, partial LitTraceAI, and full LitTraceAI. It also included a detailed evaluation of the full LitTraceAI output against four predefined quality criteria: heading representativeness, structure and logical flow, critical analysis, and coverage.
 
-## 💬 Qualitative Findings
+The findings provided evidence concerning perceived quality, the influence of structured guidance, the criteria underlying expert judgements, and the capabilities and limitations of the generated literature reviews.
 
-### Step 0 · Participant Profile and Scientific-Writing Practices
+These results are documented in the companion repository rather than repeated here.
 
-The 26 participants came from social and behavioural sciences (15), STEM (6), and health and life sciences (5). They averaged 17 years of research experience, had each published at least 10 peer-reviewed papers, and reported extensive experience writing or evaluating literature reviews. All reported advanced or native English proficiency and evaluated a topic within an established research area.
+**[Explore the Evaluation Session Results](https://github.com/fcobolanos/LitTraceAI_Implementation#-expert-evaluation-results)**
 
-General-purpose generative AI, reference managers, and writing tools were the most commonly reported tool categories. Participants mainly used generative AI for language support, especially improving writing style (84.6%), checking grammar and spelling (80.8%), and translating text (73.1%). Fewer reported using it to generate literature reviews (42.3%). The profile provides context for the evaluation. The writing-practice responses were collected in Step 1.1.
+## 💬 Expert Feedback
 
-### Step 1 · Blind Evaluation
+Step 2 extended the evaluation beyond the quality of generated content to examine experts' broader perspectives on LitTraceAI and its potential role in research practice.
 
-Experts’ rationales informed ten quality criteria.
+The Open Discussion explored five analytical questions concerning comparisons with other generative AI tools, perceived value, weaknesses, strengths, and opportunities for improvement. Follow-up conversations also revealed broader concerns relevant to AI-assisted literature review.
 
-| Quality criterion | What it assesses |
-| --- | --- |
-| Coverage | Whether the review addresses relevant studies, themes, and perspectives. |
-| Citation accuracy | Whether citations correctly identify sources and support the claims they accompany. |
-| Citation distribution | Whether citations are placed where support is needed and draw appropriately on relevant sources. |
-| Crosschecking | Whether the review compares evidence across studies and identifies agreement or disagreement. |
-| Critical analysis | Whether the review interprets findings, limitations, and gaps across studies. |
-| Logical flow | Whether ideas and paragraphs connect coherently. |
-| Logical structure | Whether headings and sections organise the material into a coherent whole. |
-| Academic language usage | Whether the review uses vocabulary and conventions appropriate to scholarly writing. |
-| Language quality | Whether the writing is clear, readable, and grammatically sound. |
-| Narrative tone | Whether the prose maintains a consistent tone suited to a scholarly review. |
+The qualitative responses were examined using reflexive thematic analysis.
 
-**Implicit evaluation criteria identified in expert judgements (Table 6.6)**
+### Comparative Evaluation of LitTraceAI
 
-| Aspect | How it shaped expert judgement |
-| --- | --- |
-| Pragmatic utility | A draft could be valuable as a starting point even when it fell short of scholarly standards. |
-| Critical trade-off in judgement | Experts weighed practical usefulness alongside academic quality. |
-| Amplification of human error | A strong pipeline could carry inaccuracies from the source material into the review. |
-| Selective acceptance | Experts kept, adapted, or discarded generated themes and insights according to their relevance and research priorities. |
-| Verifiability over factuality | Traceability let experts inspect the evidence behind claims and verify them against the literature. |
+Experts distinguished LitTraceAI from other generative AI tools primarily through three dimensions.
 
-### Step 1 · Detailed Evaluation
+**Transparency and Citation Integrity** concerned the ability to inspect generated content, trace claims to their original source sentences, examine textual transformations, and assess citation support. These mechanisms were perceived as distinctive because they exposed relationships between generated statements and their underlying evidence.
 
-Experts judged whether the heading descriptions accurately and comprehensively reflected the source material. They also considered thematic depth and academic language. Their explanations for structure and logical flow, critical analysis, and coverage offered less detail about how they interpreted those criteria.
+**Scholarly Synthesis and Academic Discourse** concerned thematic organisation, comparisons between studies, critical analysis, and academic writing conventions.
 
-**Factors influencing expert evaluations of LitTraceAI heading descriptions (Table 7.5)**
+**Usability** concerned the simplicity of the interface and reduced navigational complexity, although this observation originated from a specialist expert rather than a broad usability assessment.
 
-| Factor | How it influenced evaluation |
-| --- | --- |
-| Efficiency gains | Experts valued useful descriptions that saved time and effort. |
-| Reliance on background sections | Using background sections could omit relevant information elsewhere in the papers. |
-| Limitations in information availability | The available sources sometimes lacked the information needed for a complete or accurate description. |
-| Limitations in inferential reasoning | The tool could miss relationships that the papers implied without stating directly. |
-| Scope limitations of the paper set | A narrow paper set could capture only part of the topic. |
-| Paper selection error | Papers irrelevant to the intended topic could distort the description. |
-| Broader disciplinary expectations | A description could represent the selected papers accurately while covering only part of the discipline’s understanding of the topic. |
-| Pragmatic utility | A description could still be useful for its intended purpose despite gaps. |
-| Selective acceptance | Experts could choose to leave out an evidence-supported point if it was peripheral to their review. |
+Additional findings included human-authorship trust, efficiency gains, and support for inferential reasoning.
 
-**Step 2 · Open discussion.** Experts valued tracing claims to supporting evidence, organising papers by theme, and using drafts as a starting point for synthesis, writing, and research training. They wanted more control over generation and revision, better access to source material, stronger citation and plagiarism checks, and richer comparisons across studies. They also raised concerns about cognitive debt, amplification of errors in the literature, and scholarly responsibility.
+### Perceived Value in Research Practice
 
-## 🧭 Research Agenda
+Within the evaluated cases, all experts perceived value in LitTraceAI. Three principal applications emerged.
 
-The research agenda draws on the LitTraceAI expert evaluation and the broader literature to identify eight directions for designing, evaluating, and using AI-assisted literature review tools. It centres on an **AI-in-the-Loop** approach in which AI supports organisation, synthesis, and drafting, while researchers retain responsibility for interpretation, verification, and scholarly decisions.
+**AI as a Drafting Tool.** LitTraceAI was perceived as useful for producing an initial literature review draft that researchers could subsequently examine, validate, and refine.
 
-![Eight research directions for AI-assisted literature review tools](./images/Research_Agenda.png)
+**AI as a Cognitive Support for Literature Synthesis.** Experts highlighted its potential to support thematic organisation, comparative analysis, research gap identification, and analytical engagement with the literature.
 
-| Research area | Focus |
-| --- | --- |
-| Knowledge modelling | Represent rhetorical roles, claims, and relationships among studies so models can organise evidence and support synthesis. |
-| Design purposes | Design for drafting, learning, or teaching and align evaluation with the intended purpose. |
-| Interaction design | Let researchers guide scope and structure before generation and inspect, question, and refine drafts afterwards. |
-| Verifiability | Let researchers inspect the generation process and trace individual claims to supporting evidence. |
-| Evaluation | Use domain-sensitive criteria, expert judgement, and qualitative evidence alongside quantitative measures. |
-| Responsible AI system design | Improve citation accuracy and provenance and address plagiarism risks in source inputs and generated outputs. |
-| Additional capabilities | Explore source navigation, output management, personalisation, literature expansion, and hypothesis generation. |
-| Implications for scholarly practice | Study effects on critical engagement, error amplification, accountability, and research work. |
+**AI Supporting Research Training.** Experts identified opportunities to support students' critical engagement with scientific literature, provided that use was accompanied by appropriate pedagogical guidance.
 
-[Download the design guidance checklist](./Guidance%20Resources/Checklist_Guidance_for_AI-Assisted_Literature_Review_Tools.xlsx).
+These findings suggest that the value of AILR tools should be considered in relation to their intended scholarly purpose rather than solely their ability to generate finished text.
+
+### Strengths and Weaknesses
+
+The analysis identified strengths and weaknesses across complementary dimensions.
+
+| Dimension | Identified strengths | Identified limitations |
+|---|---|---|
+| **Transparency and verification** | Source traceability, provenance inspection, and citation-support assessments. | Unclear citation-support thresholds and limited visibility of the overall generation process. |
+| **Scholarly synthesis** | Thematic organisation, comparative synthesis, and research gap identification. | Limited inferential reasoning and reliance on selected sections of source papers. |
+| **Interaction** | Navigational simplicity and accessible presentation. | Limited iterative feedback, researcher control, and direct access to source documents. |
+| **Academic integrity** | Visibility of textual transformations supports inspection. | Limited plagiarism verification and concerns about insufficient textual transformation in isolated cases. |
+| **Literature coverage** | Integration of evidence from the selected paper collection. | Dependence on the relevance and scope of the provided literature. |
+
+These findings identify capabilities worth preserving and limitations that motivate further research. They should be interpreted within the scope of the evaluated prototype.
+
+### Opportunities for Improvement
+
+Expert recommendations were organised into four areas:
+
+**Enhancing Usability and User Interaction.** Greater researcher control, user-defined headings, direct access to source papers, sentence highlighting, filtering, and export functionality.
+
+**Enhancing Transparency and Academic Integrity.** Clearer evidence-support criteria, stronger citation verification, improved text transformation, and plagiarism-related safeguards.
+
+**Enhancing Analytical Capability, Citation Accuracy, and Literature Coverage.** Literature expansion, identification of primary and secondary citations, and possible support for hypothesis generation.
+
+**Enhancing Literature Representation.** Higher-level representations making relationships among concepts, claims, and studies explicit.
+
+These recommendations inform potential extensions to LitTraceAI while also motivating broader investigation into the capabilities required by future AILR systems.
+
+### Broader Concerns
+
+Follow-up conversations identified five additional considerations:
+
+| Concern | Research implication |
+|---|---|
+| **Scientific Literature Understanding** | Investigate the capacities required to synthesise, interpret, and critically evaluate knowledge across studies. |
+| **Cognitive Debt** | Examine whether reliance on AI-generated content affects researchers' critical engagement and analytical skills. |
+| **Professional Displacement** | Investigate potential implications for researchers' future roles and scholarly responsibilities. |
+| **Ethical Implications** | Address accountability, academic integrity, and the responsible use of AI-generated scholarly content. |
+| **AI Amplification of Human Errors** | Examine how AI systems may reproduce or reinforce inaccuracies already present in source literature. |
+
+These concerns are exploratory findings, some identified by a limited number of experts. Their significance lies in the questions they raise for future research.
+
+### Implications for the Research Agenda
+
+The expert feedback provides several directions for advancing AILR tools: preserving transparency and researcher oversight; strengthening interactive synthesis and source verification; investigating richer representations of scientific knowledge; developing evaluation approaches sensitive to scholarly practice; and examining the implications of AI assistance for critical engagement and accountability.
+
+Together with the Evaluation Session findings and broader literature, these observations inform the preliminary research agenda presented below.
+
+---
+
+## 🧭 Preliminary Research Agenda
+
+The preliminary research agenda identifies eight interconnected areas for future research into the design, evaluation, and responsible use of AI-Assisted Literature Review tools.
+
+The following figure summarises the proposed research directions.
+
+![Eight research directions for AI-Assisted Literature Review tools](./images/Research_Agenda.png)
+
+### 1. Knowledge Modelling
+
+Investigates how scientific knowledge can be represented computationally to support literature organisation, synthesis, interpretation, and critical evaluation.
+
+Potential directions include rhetorical structures, claims and their provenance, relationships among studies, and determining when lightweight or more explicit knowledge representations are appropriate.
+
+### 2. Design Purposes
+
+Examines the different purposes for which AILR tools may be developed, including drafting, learning, and teaching.
+
+The intended purpose should guide the capabilities, interaction mechanisms, and evaluation approaches incorporated into a system.
+
+### 3. Interaction Design
+
+Investigates how researchers can guide and refine AI-assisted literature review activities.
+
+This includes control over scope and structure, iterative interaction, inspection of generated content, and the preservation of researcher agency through an AI-in-the-Loop approach.
+
+### 4. Verifiability
+
+Examines how AI-assisted literature review tools can support inspection and assessment of the evidence underlying generated claims.
+
+Research directions include provenance mechanisms, citation-support assessments, source inspection, and explanations of the generation process.
+
+### 5. Evaluation
+
+Investigates how the quality and usefulness of AILR tools should be assessed.
+
+This includes domain-sensitive evaluation criteria, evaluator expertise, user competencies, evaluation protocols, and the integration of quantitative measures with qualitative evidence.
+
+### 6. Responsible AI System Design
+
+Examines mechanisms for improving the scholarly reliability and responsible use of AILR systems.
+
+Particular considerations include citation accuracy, plagiarism-related risks, provenance, and the integrity of generated and source content.
+
+### 7. Additional Capabilities
+
+Explores functionalities that could extend AILR tools beyond initial review generation.
+
+Examples include source navigation, output management, personalisation, literature expansion, hypothesis generation, and richer representations of relationships across the literature.
+
+### 8. Implications for Scholarly Practice
+
+Investigates the broader consequences of integrating AI into literature review activities.
+
+These include researcher responsibility, critical engagement, cognitive debt, error amplification, academic integrity, professional roles, and ethical considerations concerning the origins and use of scientific knowledge.
+
+### Cross-Cutting Considerations
+
+The proposed areas are interconnected. Advances in knowledge modelling can influence synthesis capabilities; interaction design and verifiability affect researchers' ability to assess generated content; and evaluation and responsible AI design provide a basis for examining the effectiveness and implications of these capabilities.
+
+The agenda should therefore be understood as a **preliminary, empirically informed set of research directions**, rather than a prescriptive framework or a complete specification of future AILR systems.
+
+## ✅ Design Guidance Checklist
+
+The preliminary research agenda is accompanied by a practical checklist intended to support researchers and developers in identifying design considerations relevant to their systems.
+
+The checklist translates the proposed research areas into guidance that can be adopted, adapted, and extended according to different design purposes, research domains, and implementation contexts.
+
+[**Download the Design Guidance Checklist**](./Guidance%20Resources/Checklist_Guidance_for_AI-Assisted_Literature_Review_Tools.xlsx)
 
 ## 📂 Repository Materials
 
-- [Appendices](./Appendices) contain supporting analyses of expert ratings, heading representativeness, and open discussion themes.
-- [Guidance Resources](./Guidance%20Resources) contains the design guidance checklist.
-- [Code](./Code), [Data](./Data), and [Results](./Results) are currently placeholders.
+| Directory | Description |
+|---|---|
+| [Appendices](./Appendices) | Supporting thematic analyses, coding frameworks, and expert evidence. |
+| [Guidance Resources](./Guidance%20Resources) | Practical checklist derived from the preliminary research agenda. |
+| [Images](./images) | Illustrations of the evaluation protocol and research agenda. |
+| [Code](./Code) | Reserved for analysis code. |
+| [Data](./Data) | Reserved for research data. |
+| [Results](./Results) | Reserved for supplementary findings. |
+
+For details of LitTraceAI's architecture, prototype implementation, evaluation protocol, and Evaluation Session results, consult the [LitTraceAI Implementation repository](https://github.com/fcobolanos/LitTraceAI_Implementation).

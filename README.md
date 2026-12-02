@@ -13,6 +13,10 @@ The empirical foundation draws on two complementary stages of the evaluation. **
 
 Together, these findings provide an empirical basis for identifying technical, methodological, Human–AI, and ethical considerations relevant to the future development and evaluation of AILR tools. The proposed agenda identifies eight research areas and is accompanied by a practical design guidance checklist. It is intended as a starting point for further investigation rather than an exhaustive or definitive framework.
 
+The following figure provides an overview of the eight interconnected research areas that constitute the proposed preliminary research agenda.
+
+![Eight research directions for AI-Assisted Literature Review tools](./images/Research_Agenda.png)
+
 ## 📖 Repository Organisation
 
 The repository is organised into the following sections.
@@ -136,10 +140,6 @@ Together with the Evaluation Session findings and broader literature, these obse
 ## 🧭 Preliminary Research Agenda
 
 The preliminary research agenda identifies eight interconnected areas for future research into the design, evaluation, and responsible use of AI-Assisted Literature Review tools.
-
-The following figure summarises the proposed research directions.
-
-![Eight research directions for AI-Assisted Literature Review tools](./images/Research_Agenda.png)
 
 ### 1. Knowledge Modelling
 

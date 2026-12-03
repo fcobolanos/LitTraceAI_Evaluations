@@ -7,7 +7,7 @@
 <a href="./Guidance%20Resources/Checklist_Guidance_for_AI-Assisted_Literature_Review_Tools.xlsx"><img alt="Design Guidance" src="https://img.shields.io/badge/Design_Guidance-475569?style=for-the-badge"></a>
 </p>
 
-This repository presents a preliminary research agenda for advancing AI-Assisted Literature Review (AILR) tools. The agenda is informed by an expert evaluation of LitTraceAI (Literature Traceability using Artificial Intelligence), a research prototype developed to operationalise a proposed architecture for AI-assisted literature review, and by the broader scientific literature.
+This repository presents a preliminary research agenda for advancing AI-Assisted Literature Review (AILR) tools. The agenda is informed by an expert evaluation of LitTraceAI (Literature Traceability using Artificial Intelligence), a research prototype developed to operationalise an architecture for AI-assisted literature review.
 
 The empirical foundation draws on two complementary stages of the evaluation. **Step 1 (Evaluation Session)** examined the quality of AI-generated literature review sections through comparative assessments and predefined quality criteria. **Step 2 (Open Discussion)** explored experts' perspectives on LitTraceAI's capabilities, limitations, potential uses, and opportunities for improvement.
 

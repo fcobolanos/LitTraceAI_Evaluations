@@ -269,61 +269,257 @@ These observations provide exploratory insights rather than definitive conclusio
 
 ## 🧭 Preliminary Research Agenda
 
-The preliminary research agenda identifies eight interconnected areas for future research into the design, evaluation, and responsible use of AI-Assisted Literature Review tools.
+Drawing on the expert evaluation findings and the broader scientific literature, the preliminary research agenda identifies eight interconnected areas for advancing AI-Assisted Literature Review (AILR) tools.
+
+These areas identify technical, methodological, Human-AI, and ethical considerations that warrant further investigation rather than proposing definitive solutions.
 
 ### 1. Knowledge Modelling
 
-Investigates how scientific knowledge can be represented computationally to support literature organisation, synthesis, interpretation, and critical evaluation.
+Knowledge modelling refers to representing aspects of how researchers organise, relate, and synthesise scientific knowledge when conducting a literature review, with the aim of computationally approximating this process.
 
-Potential directions include rhetorical structures, claims and their provenance, relationships among studies, and determining when lightweight or more explicit knowledge representations are appropriate.
+The following table outlines three complementary research directions.
+
+| Research direction | Key considerations |
+|---|---|
+| **Conceptualising Knowledge Representations** | Investigate what scientific knowledge should be represented, including rhetorical structures, claims, provenance, and logical relationships within and across studies. |
+| **Operationalising Knowledge Representations** | Investigate how knowledge representations can be operationalised computationally and the level of explicitness they require, distinguishing between lighter-weight and fully explicit representations. |
+| **Augmenting Foundation Models** | Investigate which forms of augmentation are required to support literature review generation, complementary AILR activities, and capacities associated with scientific literature understanding. |
+
+Regarding the operationalisation of knowledge representations, **lighter-weight representations**, as implemented in LitTraceAI, model selected aspects of knowledge organisation without explicitly representing individual claims, their provenance, and logical relationships. In contrast, **fully explicit representations** directly model these elements and their relationships, potentially through approaches such as GraphRAG.
+
+The evaluation of LitTraceAI provides **indicative evidence that lighter-weight representations may be sufficient to support literature synthesis in certain contexts**. However, this does not establish that fully explicit representations are unnecessary.
+
+Furthermore, augmentation should be investigated beyond literature review generation, as illustrated below.
+
+| Activity | Potential focus of augmentation |
+|---|---|
+| Literature Review Generation | Knowledge organisation, comparative synthesis, planning, and structured generation. |
+| User Interaction | Researcher-guided exploration and iterative refinement. |
+| Verifiability | Provenance inspection and assessment of evidential support. |
+| Citation Accuracy | Evidence attribution and citation-support classification. |
+| Plagiarism Safeguards | Identification of potentially problematic source reuse. |
+| Human-AI Considerations | Cognitive engagement, factuality assessment, and researcher oversight. |
+
+An additional research direction concerns whether foundation model augmentation can support the **potential expert-dependent capacities** identified during the evaluation. These include literature integration, disciplinary understanding, evaluation of evidence and bias, recognition of missing information, reasoning beyond explicit information, and conceptual and theoretical reasoning. Their descriptions are presented in the [**Identified Concerns**](https://github.com/fcobolanos/LitTraceAI_Evaluations#identified-concerns) subsection of the Expert Evaluation Results.
+
+These capacities represent exploratory observations from experts rather than established limitations of AI systems. Future research should investigate whether, to what extent, and through which mechanisms foundation model augmentation could support them.
+
+**Questions for further research:**
+
+- What scientific knowledge and relationships should be represented to support AILR?
+- When are lighter-weight representations sufficient, and when are fully explicit representations required?
+- How do knowledge representation requirements vary across research domains?
+- Which AILR activities and expert-dependent capacities require foundation model augmentation?
+- How might augmentation requirements change as foundation models become more capable?
+
+---
 
 ### 2. Design Purposes
 
-Examines the different purposes for which AILR tools may be developed, including drafting, learning, and teaching.
+AILR tools should be designed according to an **AI-in-the-Loop approach**, whereby AI supports analysis, synthesis, and drafting while researchers retain responsibility for interpretation, validation, decision-making, and accountability.
 
-The intended purpose should guide the capabilities, interaction mechanisms, and evaluation approaches incorporated into a system.
+The findings suggest three design purposes and an additional consideration regarding evaluation and technology adoption, as summarised below.
+
+| Research direction | Objective | Evaluators and competencies |
+|---|---|---|
+| **Drafting Tool** | Support the production of an initial literature review draft through organisation, synthesis, and preliminary text generation. | Experienced researchers with research and domain expertise. |
+| **Learning Tool** | Support the development of literature analysis, synthesis, critical thinking, and evaluation skills. | Novice researchers developing these competencies, with educational researchers and instructors assessing learning outcomes. |
+| **Teaching Tool** | Support research training through guided discussion, critique, and reflection on AI-generated content. | Educators with research and domain expertise, alongside learners developing literature review competencies. |
+| **Evaluation and Technology Adoption** | Investigate the relationship between those qualified to evaluate AILR tools and those most likely to adopt them. | User profiles and competencies should be considered according to the intended design purpose. |
+
+Importantly, **the individuals best qualified to evaluate an AILR tool may not necessarily be its primary adopters**. Experienced researchers may be better positioned to assess scholarly quality, whereas novice researchers may perceive greater benefits from drafting assistance.
+
+Furthermore, the educational value of learning and teaching tools may depend not only on the quality of generated outputs but also on opportunities for critical examination and pedagogical mediation.
+
+**Questions for further research:**
+
+- How does interaction with AILR tools influence the development of literature synthesis and critical thinking skills?
+- How can educators integrate AI-generated literature reviews into research training?
+- To what extent do qualified evaluators correspond to the users most likely to adopt these tools?
+- How should success be evaluated across drafting, learning, and teaching purposes?
+
+---
 
 ### 3. Interaction Design
 
-Investigates how researchers can guide and refine AI-assisted literature review activities.
+Interaction design examines how researchers can guide literature review generation and subsequently inspect, verify, explore, and refine generated content.
 
-This includes control over scope and structure, iterative interaction, inspection of generated content, and the preservation of researcher agency through an AI-in-the-Loop approach.
+The findings suggest two complementary interaction phases, summarised in the following table.
+
+| Research direction | Objective | Potential interaction mechanisms |
+|---|---|---|
+| **Pre-generation Interaction** | Enable researchers to guide the generation process according to their research objectives. | User-defined headings, configurable presentation styles, and configurable source inputs. |
+| **Post-generation Interaction** | Enable researchers to inspect, verify, question, and refine generated content. | Iterative feedback, targeted exploration, provenance inspection, and evidence verification. |
+
+More specifically, post-generation interaction can operate at different levels of granularity, as illustrated below.
+
+| Interaction level | Key considerations |
+|---|---|
+| **Overall Level** | Support exploration, questioning, evaluation, and iterative refinement of the generated literature review as a whole. |
+| **Sentence Level** | Support provenance inspection, direct access to source papers, source sentence highlighting, and verification of individual claims. |
+
+Although the findings primarily support overall-level and sentence-level interaction, paragraph-level and section-level interaction represent potential extensions requiring further investigation.
+
+Importantly, **pre-generation interaction alone is insufficient to establish meaningful researcher oversight**. Researchers must also be able to engage critically with generated content after generation.
+
+**Questions for further research:**
+
+- How should post-generation interaction mechanisms be designed to support researchers in verifying, refining, and validating AI-assisted literature reviews?
+- How can AI-in-the-Loop principles be incorporated into literature review generation workflows to ensure meaningful human oversight throughout the review process?
+
+---
 
 ### 4. Verifiability
 
-Examines how AI-assisted literature review tools can support inspection and assessment of the evidence underlying generated claims.
+The expert evaluation identified **verifiability as a fundamental requirement for AILR tools**, enabling researchers to inspect the relationship between generated content and its supporting evidence.
 
-Research directions include provenance mechanisms, citation-support assessments, source inspection, and explanations of the generation process.
+The findings suggest two complementary levels of verifiability, summarised below.
+
+| Research direction | Objective | Potential mechanisms |
+|---|---|---|
+| **Overall-level Verifiability** | Enable researchers to assess how the literature review was produced and how evidence is represented throughout the generated output. | Generation process overviews and aggregate citation-support indicators. |
+| **Sentence-level Verifiability** | Enable researchers to inspect the relationship between individual generated statements and their supporting evidence. | Source sentence inspection, provenance explanations, citation-support classifications, and potential confidence-level indicators. |
+
+For instance, the sentence-level citation-support classifications implemented in LitTraceAI (Full Support, Partial Support, and No Support) could be aggregated to provide an overview of evidential support across the generated literature review.
+
+Furthermore, an expert from Engineering expressed a preference for quantitative confidence indicators, suggesting that **verifiability mechanisms may need to accommodate disciplinary and individual preferences**.
+
+**Questions for further research:**
+
+- Which mechanisms can support effective verification of an entire generated literature review?
+- How should citation support be communicated to researchers?
+- How do verifiability preferences vary across research domains and users?
+- Which verification mechanisms are appropriate at intermediate levels, such as paragraphs and sections?
+
+---
 
 ### 5. Evaluation
 
-Investigates how the quality and usefulness of AILR tools should be assessed.
+The findings suggest that evaluating AILR tools requires moving beyond lexical and semantic similarity measures towards a **multidimensional evaluation approach grounded in scholarly expectations and expert judgement**.
 
-This includes domain-sensitive evaluation criteria, evaluator expertise, user competencies, evaluation protocols, and the integration of quantitative measures with qualitative evidence.
+The following table synthesises five interrelated evaluation components.
+
+| Research direction | Guiding question | Key considerations |
+|---|---|---|
+| **Research Domain** | Where is the tool being used? | Consider disciplinary conventions, research topic characteristics, literature review practices, and information availability. |
+| **Evaluation Metrics** | What constitutes quality? | Assess scholarly quality using empirically grounded criteria and, where applicable, interaction-related metrics. |
+| **User Types and Competencies** | Who can judge it? | Identify evaluator profiles and competencies according to the intended design purpose. |
+| **Evaluation Approaches** | How should it be evaluated? | Employ mixed-methods or qualitative approaches according to the evaluation objectives and insights sought. |
+| **Evaluation Protocols** | How should the evaluation study be conducted? | Align data collection with evaluation objectives while supporting methodological rigour through dependability and auditability. |
+
+Regarding evaluation metrics, the expert evaluation identified ten quality criteria: **Coverage, Citation Accuracy, Citation Distribution, Crosschecking, Critical Analysis, Logical Flow, Logical Structure, Academic Language Usage, Language Quality, and Narrative Tone**. These criteria provide an empirically grounded basis for assessing scholarly quality and are defined in the [**Characterisation of literature review quality**](https://github.com/fcobolanos/LitTraceAI_Implementation#characterisation-of-literature-review-quality) subsection of the companion LitTraceAI Implementation repository.
+
+Among these criteria, **Coverage, Critical Analysis, and Academic Language Usage** obtained the highest frequencies within their respective themes, providing a potential starting point for developing and validating evaluation approaches.
+
+However, these criteria primarily address content inspection. Tools supporting content interaction may require additional metrics derived empirically or adapted from established Human-Computer Interaction frameworks.
+
+**Questions for further research:**
+
+- How do disciplinary conventions, topic characteristics, and information availability influence generated literature review quality?
+- How can empirically grounded quality criteria be operationalised into reliable evaluation metrics and benchmarks?
+- Which additional metrics are required to evaluate interactive AILR tools?
+- Which evaluator competencies and evaluation approaches are appropriate for different design purposes?
+
+The [**Expert Evaluation Protocol**](https://github.com/fcobolanos/LitTraceAI_Implementation#-expert-evaluation-protocol) of LitTraceAI provides an example of an evaluation protocol incorporating expert review, pilot testing, participant preparation, and methodological documentation.
+
+---
 
 ### 6. Responsible AI System Design
 
-Examines mechanisms for improving the scholarly reliability and responsible use of AILR systems.
+Responsible AI system design examines safeguards that support the reliability, evidential grounding, and academic integrity of generated literature reviews. Two complementary research directions emerge. **Citation Accuracy** concerns the fidelity, validity, transparency, and traceability of relationships between generated claims and cited evidence. **Plagiarism**, meanwhile, concerns originality-related risks arising from both the source material used by AILR tools and the content they generate.
 
-Particular considerations include citation accuracy, plagiarism-related risks, provenance, and the integrity of generated and source content.
+Regarding Citation Accuracy, experts identified two issues requiring further investigation, as summarised below.
+
+| Identified issue | Potential research direction |
+|---|---|
+| **Distinguishing Primary and Secondary Citations** | Make indirect evidence attribution transparent and provide indicators of secondary citation use at different levels of granularity. |
+| **Criteria for Citation Support Classification** | Refine existing support classifications to account for missing citations, insufficient evidence, secondary referencing, and alignment between claim wording and evidential support. |
+
+Similarly, plagiarism-related safeguards should distinguish between two stages of the literature review generation process.
+
+| Stage | Potential research direction |
+|---|---|
+| **Source-input Stage** | Investigate mechanisms for identifying potentially plagiarised or improperly reused content within source documents. |
+| **Generated-output Stage** | Investigate mechanisms for identifying insufficient textual transformation, excessive similarity, and inadequate attribution in generated literature reviews. |
+
+As a complementary direction, LitTraceAI's transformation taxonomy could support the identification of content relying heavily on low-transformation forms of source reuse. However, **transformation indicators should not be interpreted as direct evidence of plagiarism**.
+
+**Questions for further research:**
+
+- How should AILR tools distinguish between primary and secondary evidence?
+- Which criteria should determine citation-support classifications in scientific literature?
+- How can generated claim wording be aligned with the strength of supporting evidence?
+- Which plagiarism safeguards are appropriate at the source-input and generated-output stages?
+- To what extent can transformation taxonomies support plagiarism-risk assessment?
+
+---
 
 ### 7. Additional Capabilities
 
-Explores functionalities that could extend AILR tools beyond initial review generation.
+The expert recommendations identified two complementary research directions. **Functional Features** concern capabilities that enhance usability, accessibility, literature exploration, and integration with existing research workflows. **Potential Extensions**, meanwhile, concern scholarly activities extending beyond literature review generation.
 
-Examples include source navigation, output management, personalisation, literature expansion, hypothesis generation, and richer representations of relationships across the literature.
+More specifically, the identified functional features can be organised into four categories, as presented below.
+
+| Functional feature category | Examples |
+|---|---|
+| **Source Exploration Features** | Multiple cues for source identification and filtering source sentences by rhetorical role. |
+| **Literature Representation Features** | Visual synthesis through diagrams, conceptual frameworks, and mental maps. |
+| **Output Management Features** | Flexible citation formatting, output export, and reference management integration. |
+| **Personalisation Features** | Audio functionality and language customisation. |
+
+Beyond these functional features, some experts identified two potential extensions, summarised in the following table.
+
+| Potential extension | Research direction |
+|---|---|
+| **Automated Literature Expansion** | Recommend relevant studies beyond the researcher-provided collection, drawing on scientific paper and citation recommendation research. |
+| **Automated Hypothesis Generation** | Identify potentially novel relationships, contradictions, patterns, and research gaps, drawing on literature-based discovery and hypothesis generation research. |
+
+These extensions were raised by a limited number of experts and should therefore be interpreted as **illustrative research opportunities rather than definitive development priorities**.
+
+**Questions for further research:**
+
+- Which functional features provide meaningful benefits across different research contexts and design purposes?
+- How can literature expansion support coverage while preserving researcher control over source selection?
+- How can hypothesis generation be grounded in scientific evidence and subjected to scholarly evaluation?
+
+---
 
 ### 8. Implications for Scholarly Practice
 
-Investigates the broader consequences of integrating AI into literature review activities.
+The integration of AILR tools into research workflows raises two complementary research directions. **Human-AI Considerations** examine how AI assistance may influence researchers' cognitive engagement, critical judgement, efficiency, oversight, and professional roles. **Ethics**, meanwhile, addresses responsibility, accountability, human oversight, and trust in the origins of scientific knowledge.
 
-These include researcher responsibility, critical engagement, cognitive debt, error amplification, academic integrity, professional roles, and ethical considerations concerning the origins and use of scientific knowledge.
+Regarding Human-AI Considerations, the expert evaluation identified six aspects warranting further investigation, as summarised below.
 
-### Cross-Cutting Considerations
+| Consideration | Potential research direction |
+|---|---|
+| **Cognitive Debt** | Investigate how reliance on generated content may affect critical thinking, analytical reasoning, and independent evaluation. |
+| **AI Amplification of Human Errors** | Investigate mechanisms for identifying inaccuracies, conflicting evidence, and uncertainty within generated syntheses. |
+| **Pragmatic Utility** | Examine the usefulness of imperfect generated content within iterative scholarly workflows. |
+| **Selective Acceptance** | Investigate mechanisms that support researchers in accepting, modifying, or rejecting generated interpretations according to their judgement. |
+| **Efficiency Gains** | Determine which literature review activities benefit most from automation while maintaining scholarly quality. |
+| **Professional Displacement** | Examine how increasingly capable AILR tools may influence researchers' roles and expertise. |
 
-The proposed areas are interconnected. Advances in knowledge modelling can influence synthesis capabilities; interaction design and verifiability affect researchers' ability to assess generated content; and evaluation and responsible AI design provide a basis for examining the effectiveness and implications of these capabilities.
+Complementing these considerations, the ethical implications can be examined from user and developer perspectives, alongside concerns regarding the origins of scientific knowledge, as illustrated below.
 
-The agenda should therefore be understood as a **preliminary, empirically informed set of research directions**, rather than a prescriptive framework or a complete specification of future AILR systems.
+| Ethical consideration | Key consideration |
+|---|---|
+| **User Responsibility** | Researchers remain accountable for the interpretation, verification, refinement, and use of generated scholarly content. |
+| **Developer Responsibility** | Developers should design systems that encourage critical engagement, verification, and meaningful researcher oversight through an AI-in-the-Loop approach. |
+| **Trust in Knowledge Origins** | Investigate how confidence in generated literature reviews is affected when underlying source material is itself wholly or partially AI-generated. |
+
+These findings emphasise that advancing AILR tools requires considering **not only what AI can automate, but also how automation may affect the capacities and responsibilities retained by researchers**.
+
+**Questions for further research:**
+
+- How can AILR tools encourage active cognitive engagement rather than passive acceptance?
+- How can these tools support the identification and communication of inaccuracies and conflicting evidence?
+- How can efficiency gains be achieved without undermining scholarly quality and researcher expertise?
+- How might increasingly capable AILR tools influence future research practices and professional roles?
+- How should AILR tools address situations in which the source material is itself generated wholly or partially by AI systems?
+
+Collectively, the eight research areas provide a preliminary basis for advancing AILR tools while preserving researcher engagement, judgement, and accountability. To support their practical application, the following section presents design guidance that researchers and developers can adapt to their objectives and contexts.
+
+---
 
 ## ✅ Design Guidance Checklist
 

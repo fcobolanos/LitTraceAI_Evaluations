@@ -11,7 +11,7 @@ This repository presents a preliminary research agenda for advancing AI-Assisted
 
 The empirical foundation draws on two complementary stages of the evaluation. **Step 1 (Evaluation Session)** examined the quality of AI-generated literature review sections through comparative assessments and predefined quality criteria. **Step 2 (Open Discussion)** explored experts' perspectives on LitTraceAI's capabilities, limitations, potential uses, and opportunities for improvement.
 
-Together, these findings provide an empirical basis for identifying technical, methodological, Human–AI, and ethical considerations relevant to the future development and evaluation of AILR tools. The proposed agenda identifies eight research areas and is accompanied by a practical design guidance checklist. It is intended as a starting point for further investigation rather than an exhaustive or definitive framework.
+Together, these findings provide an empirical basis for identifying technical, methodological, Human-AI, and ethical considerations relevant to the future development and evaluation of AILR tools. The proposed agenda identifies eight research areas and is accompanied by a practical design guidance checklist. It is intended as a starting point for further investigation rather than an exhaustive or definitive framework.
 
 The following figure provides an overview of the eight interconnected research areas that constitute the proposed preliminary research agenda.
 

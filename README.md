@@ -269,6 +269,8 @@ These observations provide exploratory insights rather than definitive conclusio
 
 Building on the expert evaluation findings and the broader scientific literature, the following eight research areas outline technical, methodological, Human-AI, and ethical directions for advancing AILR tools.
 
+The [**research agenda figure**](https://github.com/fcobolanos/LitTraceAI_Evaluations/blob/main/images/Research_Agenda.png) presented in the introduction provides a visual overview of these interconnected areas, which are elaborated in the following subsections.
+
 ### 1. Knowledge Modelling
 
 Knowledge modelling refers to representing aspects of how researchers organise, relate, and synthesise scientific knowledge when conducting a literature review, with the aim of computationally approximating this process.

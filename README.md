@@ -2,7 +2,7 @@
 
 <p align="center">
 <a href="https://github.com/fcobolanos/LitTraceAI_Implementation"><img alt="LitTraceAI Implementation" src="https://img.shields.io/badge/LitTraceAI_Implementation-2563eb?style=for-the-badge"></a>
-<a href="#-expert-feedback"><img alt="Expert Feedback" src="https://img.shields.io/badge/Expert_Feedback-475569?style=for-the-badge"></a>
+<a href="#-expert-evaluation-results"><img alt="Expert Evaluation Results" src="https://img.shields.io/badge/Expert_Evaluation_Results-475569?style=for-the-badge"></a>
 <a href="#-preliminary-research-agenda"><img alt="Research Agenda" src="https://img.shields.io/badge/Research_Agenda-475569?style=for-the-badge"></a>
 <a href="./Guidance%20Resources/Checklist_Guidance_for_AI-Assisted_Literature_Review_Tools.xlsx"><img alt="Design Guidance" src="https://img.shields.io/badge/Design_Guidance-475569?style=for-the-badge"></a>
 </p>
@@ -24,8 +24,7 @@ The repository is organised into the following sections.
 | Section | Description |
 |---|---|
 | [Overview](#-overview) | Introduces the empirical and conceptual foundations of the research agenda. |
-| [Evaluation Session Results](#-evaluation-session-results) | Directs readers to the comparative evaluation and quality criteria findings documented in the LitTraceAI Implementation repository. |
-| [Expert Feedback](#-expert-feedback) | Presents the findings from the Open Discussion, including perceived value, strengths, weaknesses, improvement opportunities, and broader concerns. |
+| [Expert Evaluation Results](#-expert-evaluation-results) | Presents the principal findings from the Evaluation Session (Step 1) and the detailed thematic findings from the Open Discussion (Step 2). |
 | [Preliminary Research Agenda](#-preliminary-research-agenda) | Describes eight proposed areas for advancing AI-assisted literature review tools. |
 | [Design Guidance Checklist](#-design-guidance-checklist) | Provides practical considerations derived from the research agenda. |
 | [Repository Materials](#-repository-materials) | Identifies supporting analyses and resources. |
@@ -46,9 +45,11 @@ The complete protocol, including the procedures followed at each step, is descri
 
 The findings from Steps 1 and 2 were considered alongside the broader literature to identify research directions extending beyond LitTraceAI to the design, evaluation, and responsible use of AILR tools.
 
-## 📊 Evaluation Session Results
+## 📊 Expert Evaluation Results
 
-The Evaluation Session provided empirical findings regarding the perceived quality of AI-generated literature review sections and the criteria experts applied when assessing them.
+The expert evaluation findings are organised into two complementary steps: the Evaluation Session (Step 1) and the Open Discussion (Step 2). Together, these findings provide an empirical foundation for the proposed preliminary research agenda.
+
+### Step 1 · Evaluation Session
 
 The comparative evaluation provided **indicative evidence that structured guidance was associated with more favourable expert evaluations** than direct generation without such guidance. Experts' qualitative rationales also supported the identification of ten quality criteria and additional considerations influencing their judgements.
 
@@ -56,85 +57,213 @@ The detailed evaluation of LitTraceAI further demonstrated its ability to genera
 
 The complete quantitative and qualitative results from Step 1 are presented in the [**Expert Evaluation Results**](https://github.com/fcobolanos/LitTraceAI_Implementation#-expert-evaluation-results) section of the companion LitTraceAI Implementation repository.
 
-## 💬 Expert Feedback
+---
 
-Step 2 extended the evaluation beyond the quality of generated content to examine experts' broader perspectives on LitTraceAI and its potential role in research practice.
+### Step 2 · Open Discussion
 
-The Open Discussion explored five analytical questions concerning comparisons with other generative AI tools, perceived value, weaknesses, strengths, and opportunities for improvement. Follow-up conversations also revealed broader concerns relevant to AI-assisted literature review.
+The Open Discussion examined how expert feedback could inform the refinement of the proposed AI-assisted literature review workflow. The following subsections present the findings derived from reflexive thematic analysis, including additional insights emerging from follow-up conversations.
 
-The qualitative responses were examined using reflexive thematic analysis.
+**Methodological note:** Frequencies represent coded instances rather than necessarily the number of individual experts. Frequency was not treated as the sole indicator of analytical significance.
 
-### Comparative Evaluation of LitTraceAI
+#### Comparative Evaluation of LitTraceAI
 
-Experts distinguished LitTraceAI from other generative AI tools primarily through three dimensions.
+The comparative evaluation identified three primary themes, with the distribution of their associated subthemes presented below.
 
-**Transparency and Citation Integrity** concerned the ability to inspect generated content, trace claims to their original source sentences, examine textual transformations, and assess citation support. These mechanisms were perceived as distinctive because they exposed relationships between generated statements and their underlying evidence.
+| Theme | Subtheme | Frequency | Percentage within theme |
+| ---|---|---:|---:|
+| Transparency and Citation Integrity | Transparency Features | 28 | 84.85% |
+|  | Citation Accuracy | 5 | 15.15% |
+| Scholarly Synthesis and Academic Discourse | Logical Structure | 9 | 39.13% |
+|  | Critical Analysis | 7 | 30.43% |
+|  | Narrative Tone | 6 | 26.09% |
+|  | Logical Flow | 1 | 4.35% |
+| Usability | Not Applicable | 1 | 100% |
 
-**Scholarly Synthesis and Academic Discourse** concerned thematic organisation, comparisons between studies, critical analysis, and academic writing conventions.
+**Transparency was consistently described as a distinguishing feature of LitTraceAI**, particularly its ability to expose the provenance and construction of generated content. Experts also identified **automatic heading generation as a distinctive capability**, highlighting its alignment with the thematic organisation of scientific literature.
 
-**Usability** concerned the simplicity of the interface and reduced navigational complexity, although this observation originated from a specialist expert rather than a broad usability assessment.
+Furthermore, an expert specialising in usability and accessibility highlighted the reduced navigational complexity compared with other AI-based literature summarisation tools.
 
-Additional findings included human-authorship trust, efficiency gains, and support for inferential reasoning.
+The following table synthesises the principal findings across the three themes.
 
-### Perceived Value in Research Practice
+| Theme | Key finding |
+| ---|---|
+| Transparency and Citation Integrity | Experts valued provenance visibility, source traceability, sentence-level explanations, and verifiable citations, which increased trust and confidence in the reliability of generated literature reviews. |
+| Scholarly Synthesis and Academic Discourse | Experts perceived LitTraceAI as producing structured, analytical, and academically appropriate literature reviews through thematic organisation, comparison of studies, and authentic scholarly writing. |
+| Usability | Simplicity of navigation and reduced interaction complexity were identified as factors that may facilitate efficient engagement with generated content. |
 
-Within the evaluated cases, all experts perceived value in LitTraceAI. Three principal applications emerged.
+Beyond the primary thematic structure, three complementary findings further informed experts' evaluations. These were analytically relevant but were not represented as subthemes within the primary themes.
 
-**AI as a Drafting Tool.** LitTraceAI was perceived as useful for producing an initial literature review draft that researchers could subsequently examine, validate, and refine.
+| Complementary finding | Description |
+| ---|---|
+| Human-Authorship Trust | Refers to the extent to which confidence in AI-generated outputs depends on the belief that the underlying source material was created by human authors rather than generated by AI systems. |
+| Efficiency Gains | Refers to the perceived value of LitTraceAI’s ability to reduce the time and effort required to complete a task while still producing useful outputs. |
+| Support for Inferential Reasoning | Refers to the ability of organised information to facilitate the identification or reconstruction of relationships that are implied rather than explicitly stated in the source material. |
 
-**AI as a Cognitive Support for Literature Synthesis.** Experts highlighted its potential to support thematic organisation, comparative analysis, research gap identification, and analytical engagement with the literature.
+---
 
-**AI Supporting Research Training.** Experts identified opportunities to support students' critical engagement with scientific literature, provided that use was accompanied by appropriate pedagogical guidance.
+#### Perceived Value and Use of LitTraceAI in Research Practice
 
-These findings suggest that the value of AILR tools should be considered in relation to their intended scholarly purpose rather than solely their ability to generate finished text.
+Within the evaluated cases, all experts perceived value in LitTraceAI. The distribution of codes across the three identified themes is presented below.
 
-### Strengths and Weaknesses
+| Theme | Code | Frequency | Percentage within theme |
+| ---|---|---:|---:|
+| AI as a Drafting Tool | Initial Draft Provision | 11 | 73.33% |
+|  | Perceived Efficiency Gains | 4 | 26.67% |
+| AI as a Cognitive Support for Literature Synthesis | Research Gap Identification | 7 | 38.89% |
+|  | Comparative Analysis | 5 | 27.78% |
+|  | Literature Structuring | 3 | 16.67% |
+|  | Theme Identification | 2 | 11.11% |
+|  | Paper Discovery | 1 | 5.56% |
+| AI Supporting Research Training | Learning Support | 6 | 66.67% |
+|  | Pedagogical Mediation | 3 | 33.33% |
 
-The analysis identified strengths and weaknesses across complementary dimensions.
+Experts particularly valued **the provision of an initial draft rather than efficiency gains alone**. They also highlighted its potential to support analytical engagement with the literature, particularly through research gap identification and comparative analysis.
 
-| Dimension | Identified strengths | Identified limitations |
-|---|---|---|
-| **Transparency and verification** | Source traceability, provenance inspection, and citation-support assessments. | Unclear citation-support thresholds and limited visibility of the overall generation process. |
-| **Scholarly synthesis** | Thematic organisation, comparative synthesis, and research gap identification. | Limited inferential reasoning and reliance on selected sections of source papers. |
-| **Interaction** | Navigational simplicity and accessible presentation. | Limited iterative feedback, researcher control, and direct access to source documents. |
-| **Academic integrity** | Visibility of textual transformations supports inspection. | Limited plagiarism verification and concerns about insufficient textual transformation in isolated cases. |
-| **Literature coverage** | Integration of evidence from the selected paper collection. | Dependence on the relevance and scope of the provided literature. |
+The following table summarises how experts conceptualised the potential role of LitTraceAI in research practice.
 
-These findings identify capabilities worth preserving and limitations that motivate further research. They should be interpreted within the scope of the evaluated prototype.
+| Theme | Key finding |
+| ---|---|
+| AI as a Drafting Tool | Experts perceived LitTraceAI as a useful starting point for literature review writing by providing structure, preliminary synthesis, and draft content that could subsequently be refined through researcher judgement and validation. |
+| AI as a Cognitive Support for Literature Synthesis | Experts associated LitTraceAI with supporting analytical engagement with the literature through research gap identification, comparative analysis, information organisation, thematic exploration, and synthesis-oriented reasoning. |
+| AI Supporting Research Training | Experts viewed LitTraceAI as a resource that can support students’ engagement with literature analysis, critical reflection, and scholarly discussion when accompanied by pedagogical guidance and supervision. |
 
-### Opportunities for Improvement
+Collectively, these findings align with **AI-in-the-Loop**, whereby AI supports scholarly activities while researchers retain responsibility for interpretation, validation, decision-making, and accountability.
 
-Expert recommendations were organised into four areas:
+---
 
-**Enhancing Usability and User Interaction.** Greater researcher control, user-defined headings, direct access to source papers, sentence highlighting, filtering, and export functionality.
+#### Weaknesses of LitTraceAI
 
-**Enhancing Transparency and Academic Integrity.** Clearer evidence-support criteria, stronger citation verification, improved text transformation, and plagiarism-related safeguards.
+The analysis of perceived weaknesses identified four primary themes. The following table presents the distribution of their associated codes.
 
-**Enhancing Analytical Capability, Citation Accuracy, and Literature Coverage.** Literature expansion, identification of primary and secondary citations, and possible support for hypothesis generation.
+| Theme | Code | Frequency | Percentage within theme |
+| ---|---|---:|---:|
+| Constraints in User Interaction | Lack of Interactive Feedback Mechanism | 4 | 28.57% |
+|  | Loss of Provenance Visibility During Scrolling | 4 | 28.57% |
+|  | Lack of Source Sentence Highlighting in Original Paper | 2 | 14.29% |
+|  | Lack of Multiple Cues for Source Identification | 1 | 7.14% |
+|  | Lack of Source Sentence Filtering Options | 1 | 7.14% |
+|  | Lack of Stylistic Flexibility in Generated Text | 1 | 7.14% |
+|  | No Direct Access to Source Papers | 1 | 7.14% |
+| Constrained Engagement with Source Material | Weak Comparative Synthesis | 3 | 37.5% |
+|  | Reliance on Related Work Sections Only | 2 | 25% |
+|  | Reliance on Secondary Citations | 2 | 25% |
+|  | Limited Inferential Reasoning | 1 | 12.5% |
+| Constraints in Academic Integrity | Low Degree of Textual Paraphrasing | 2 | 66.67% |
+|  | Lack of Plagiarism Verification of Source Content | 1 | 33.33% |
+| Constraints in Transparency | Unclear Sentence Thresholds for Citation Support Levels | 2 | 50% |
+|  | Absence of Confidence Level Citation | 1 | 25% |
+|  | Lack of Generation Process Overview | 1 | 25% |
 
-**Enhancing Literature Representation.** Higher-level representations making relationships among concepts, claims, and studies explicit.
+Experts particularly highlighted **limited opportunities for iterative interaction and difficulties maintaining provenance visibility** while navigating generated content. Furthermore, some experts questioned the reliance on background sections, noting that relevant analytical insights may appear in other sections of research papers.
 
-These recommendations inform potential extensions to LitTraceAI while also motivating broader investigation into the capabilities required by future AILR systems.
+The principal weaknesses identified through the thematic analysis are summarised below.
 
-### Broader Concerns
+| Theme | Key finding |
+| ---|---|
+| Constraints in User Interaction | Experts identified opportunities to improve interaction, verification support, provenance accessibility, and iterative collaboration during literature review generation. |
+| Constrained Engagement with Source Material | Experts highlighted limitations related to comparative synthesis, reliance on background sections and secondary citations, and the limited generation of inferential interpretations. |
+| Constraints in Academic Integrity | Experts raised concerns regarding limited textual transformation and the absence of mechanisms to identify plagiarism-related issues in source content. |
+| Constraints in Transparency | Experts emphasised the need for clearer evidence support criteria, enhanced interpretability mechanisms, and greater visibility of the workflow used to generate literature reviews. |
 
-Follow-up conversations identified five additional considerations:
+However, some expectations extended beyond the primary design goals of LitTraceAI, particularly regarding inferential reasoning and source validation. LitTraceAI was designed primarily to support **the verifiability of generated content rather than the factual validation of original sources**.
 
-| Concern | Research implication |
-|---|---|
-| **Scientific Literature Understanding** | Investigate the capacities required to synthesise, interpret, and critically evaluate knowledge across studies. |
-| **Cognitive Debt** | Examine whether reliance on AI-generated content affects researchers' critical engagement and analytical skills. |
-| **Professional Displacement** | Investigate potential implications for researchers' future roles and scholarly responsibilities. |
-| **Ethical Implications** | Address accountability, academic integrity, and the responsible use of AI-generated scholarly content. |
-| **AI Amplification of Human Errors** | Examine how AI systems may reproduce or reinforce inaccuracies already present in source literature. |
+---
 
-These concerns are exploratory findings, some identified by a limited number of experts. Their significance lies in the questions they raise for future research.
+#### Strengths of LitTraceAI
 
-### Implications for the Research Agenda
+The analysis of perceived strengths identified four primary themes, with the distribution of coded instances presented below.
 
-The expert feedback provides several directions for advancing AILR tools: preserving transparency and researcher oversight; strengthening interactive synthesis and source verification; investigating richer representations of scientific knowledge; developing evaluation approaches sensitive to scholarly practice; and examining the implications of AI assistance for critical engagement and accountability.
+| Theme | Subtheme | Frequency | Percentage within theme |
+| ---|---|---:|---:|
+| Transparency and Citation Integrity | Transparency Features | 51 | 94.44% |
+|  | Citation Accuracy | 3 | 5.56% |
+| Scholarly Synthesis and Academic Organisation | Logical Structure | 17 | 70.83% |
+|  | Critical Analysis | 7 | 29.17% |
+| Coverage | Not Applicable | 5 | 100% |
+| Usability and Accessibility | Not Applicable | 2 | 100% |
 
-Together with the Evaluation Session findings and broader literature, these observations inform the preliminary research agenda presented below.
+Experts particularly valued **the ability to inspect how generated statements were constructed from source material**, rather than citation accuracy alone. They also highlighted **grounding the generated literature review in researcher-selected papers** as a distinctive capability that reduced the introduction of irrelevant information and fabricated references.
+
+Building on these observations, the following table summarises the principal strengths.
+
+| Theme | Key finding |
+| ---|---|
+| Transparency and Citation Integrity | Experts primarily valued LitTraceAI’s transparency mechanisms, including provenance visibility, source traceability, citation support indicators, and explanation features, which supported verification, interpretability, trust, and researcher oversight. |
+| Scholarly Synthesis and Academic Organisation | Experts perceived LitTraceAI as supporting academically structured literature reviews through thematic organisation, logical sequencing, comparative synthesis, and research gap identification, thereby facilitating higher-order scholarly analysis. |
+| Coverage | Experts valued LitTraceAI’s ability to generate comprehensive syntheses grounded in researcher-selected papers while supporting integration across multiple studies and maintaining fidelity to the source literature. |
+| Usability and Accessibility | Experts perceived LitTraceAI as intuitive and accessible, highlighting ease of interaction, navigational simplicity, visual readability, and accessibility-related aspects of the interface. |
+
+The usability and accessibility observations originated from a single specialist and should therefore be interpreted as relevant expert insights rather than broader conclusions.
+
+---
+
+#### Opportunities for Improving LitTraceAI
+
+The analysis of expert recommendations identified four primary themes. The following table presents the distribution of their associated codes.
+
+| Theme | Code | Frequency | Percentage within theme |
+| ---|---|---:|---:|
+| Enhancing Usability and User Interaction | Visual Synthesis of Literature | 6 | 27.27% |
+|  | Source Sentence Highlighting in Original Paper | 4 | 18.18% |
+|  | Direct Access to Source Papers | 2 | 9.09% |
+|  | Flexible Citation Formatting | 2 | 9.09% |
+|  | Source Sentence Filtering Options | 2 | 9.09% |
+|  | Audio Functionality | 1 | 4.55% |
+|  | Inclusion of Medical Images as Input | 1 | 4.55% |
+|  | Inclusion of User-Defined Headings as Input | 1 | 4.55% |
+|  | Language Customisation | 1 | 4.55% |
+|  | Multiple Cues for Source Identification | 1 | 4.55% |
+|  | Output Export Functionality | 1 | 4.55% |
+| Enhancing Transparency and Academic Integrity | Sentence Thresholds for Citation Support Levels | 4 | 50% |
+|  | Plagiarism Detection | 2 | 25% |
+|  | Citation Precision | 1 | 12.5% |
+|  | Improve Text Transformation | 1 | 12.5% |
+| Enhancing Analytical Capability, Citation Accuracy, and Literature Coverage | Automated Literature Expansion | 3 | 60% |
+|  | Automated Hypothesis Generation | 1 | 20% |
+|  | Distinguishing Primary vs. Secondary Citations | 1 | 20% |
+| Enhancing Literature Representation | Need for Higher-Level Knowledge Representation | 1 | 100% |
+
+Experts particularly emphasised **visual representations of the literature, source sentence highlighting within original papers, and clearer criteria for determining citation support levels**. Moreover, one expert highlighted the need for **higher-level knowledge representations that expose the conceptual and argumentative structure of the literature**, extending beyond narrative synthesis.
+
+The following table synthesises these recommendations into four directions for future development.
+
+| Theme | Key finding |
+| ---|---|
+| Enhancing Usability and User Interaction | Experts recommended features aimed at improving accessibility, workflow integration, verification support, and flexibility in how generated literature reviews are explored, structured, and utilised within research activities. |
+| Enhancing Transparency and Academic Integrity | Experts emphasised the need for stronger mechanisms to communicate evidential support, improve citation transparency, strengthen academic integrity safeguards, and facilitate assessment of the reliability of generated content. |
+| Enhancing Analytical Capability, Citation Accuracy, and Literature Coverage | Experts highlighted opportunities to extend LitTraceAI beyond literature synthesis by supporting identification of additional relevant studies, hypothesis generation, and clearer attribution of evidence sources. |
+| Enhancing Literature Representation | Experts highlighted the value of higher-level knowledge representations that make relationships between concepts, claims, and studies explicit, thereby supporting deeper interpretation, synthesis, and reasoning about the literature. |
+
+---
+
+#### Identified Concerns
+
+Beyond the predefined evaluation questions, additional insights emerged from follow-up conversations. Although raised by a limited number of experts, these observations were considered analytically relevant because of their broader implications for AI-assisted literature review.
+
+In particular, experts raised concerns regarding **the potential erosion of cognitive capacities traditionally developed through scientific writing** and the difficulty of reproducing certain expert-dependent capacities through AI-assisted literature review.
+
+The following table summarises the emerging concerns.
+
+| Theme | Key finding |
+| ---|---|
+| Scientific Literature Understanding | Involves the capacity to synthesise, interpret, and critically evaluate knowledge across multiple studies. This represents an exploratory conceptualisation derived from expert observations rather than a definitive definition. |
+| Cognitive Debt | Reliance on AI-generated outputs may weaken critical thinking, analytical reasoning, source verification, and independent evaluation skills that are traditionally developed through engagement in scientific writing processes. |
+| Professional Displacement | Increasingly capable AI may contribute to the future reduction, marginalisation, or replacement of researchers’ roles in academic and research-related activities. |
+| Ethical Implications | The use of AI-generated scholarly content raises considerations regarding researcher responsibility, academic integrity, accountability, and appropriate use within scholarly communication and knowledge production. |
+| AI Amplification of Human Errors | AI may reproduce, reinforce, or amplify inaccuracies, biases, conceptual misunderstandings, and citation-related distortions embedded within the scientific literature used for training. |
+
+More specifically, the analysis of Scientific Literature Understanding identified potential expert-dependent capacities that some experts perceived as difficult to reproduce through AI-assisted literature review, as described below.
+
+| Potential expert-dependent capacity | Description |
+| ---|---|
+| Literature Integration | Integrating knowledge across a sufficiently broad and representative range of studies, theories, and perspectives. |
+| Disciplinary Understanding | Drawing on knowledge of the research domain to understand and situate findings within the broader disciplinary context. |
+| Evaluation of Evidence and Bias | Applying scholarly judgement to assess the adequacy, limitations, and potential biases of evidence and conclusions. |
+| Recognition of Missing Information | Identifying information or evidence that is absent but necessary for a sufficiently complete understanding of a topic. |
+| Reasoning Beyond Explicit Information | Identifying implicit relationships and developing connections or explanations that are not directly stated in individual studies. |
+| Conceptual and Theoretical Reasoning | Reasoning at higher levels of abstraction and evaluating competing or evolving theoretical perspectives, conceptual ambiguity, and complex constructs. |
+
+These observations provide exploratory insights rather than definitive conclusions regarding scientific literature understanding or the limitations of AI systems.
 
 ---
 

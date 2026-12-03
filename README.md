@@ -79,9 +79,7 @@ The comparative evaluation identified three primary themes, with the distributio
 |  | Logical Flow | 1 | 4.35% |
 | Usability | Not Applicable | 1 | 100% |
 
-**Transparency was consistently described as a distinguishing feature of LitTraceAI**, particularly its ability to expose the provenance and construction of generated content. Experts also identified **automatic heading generation as a distinctive capability**, highlighting its alignment with the thematic organisation of scientific literature.
-
-Furthermore, an expert specialising in usability and accessibility highlighted the reduced navigational complexity compared with other AI-based literature summarisation tools.
+Experts identified **transparency and automatic heading generation as distinctive capabilities** relative to other approaches. An expert specialising in usability and accessibility also highlighted reduced navigational complexity compared with other AI-based literature summarisation tools. The [Strengths of LitTraceAI](#strengths-of-littraceai) subsection examines the positive attributes in greater detail.
 
 The following table synthesises the principal findings across the three themes.
 
@@ -269,9 +267,7 @@ These observations provide exploratory insights rather than definitive conclusio
 
 ## 🧭 Preliminary Research Agenda
 
-Drawing on the expert evaluation findings and the broader scientific literature, the preliminary research agenda identifies eight interconnected areas for advancing AI-Assisted Literature Review (AILR) tools.
-
-These areas identify technical, methodological, Human-AI, and ethical considerations that warrant further investigation rather than proposing definitive solutions.
+Building on the expert evaluation findings and the broader scientific literature, the following eight research areas outline technical, methodological, Human-AI, and ethical directions for advancing AILR tools.
 
 ### 1. Knowledge Modelling
 
@@ -300,9 +296,7 @@ Furthermore, augmentation should be investigated beyond literature review genera
 | Plagiarism Safeguards | Identification of potentially problematic source reuse. |
 | Human-AI Considerations | Cognitive engagement, factuality assessment, and researcher oversight. |
 
-An additional research direction concerns whether foundation model augmentation can support the **potential expert-dependent capacities** identified during the evaluation. These include literature integration, disciplinary understanding, evaluation of evidence and bias, recognition of missing information, reasoning beyond explicit information, and conceptual and theoretical reasoning. Their descriptions are presented in the [**Identified Concerns**](https://github.com/fcobolanos/LitTraceAI_Evaluations#identified-concerns) subsection of the Expert Evaluation Results.
-
-These capacities represent exploratory observations from experts rather than established limitations of AI systems. Future research should investigate whether, to what extent, and through which mechanisms foundation model augmentation could support them.
+An additional research direction concerns whether foundation model augmentation can support the **potential expert-dependent capacities** identified during the evaluation, as described in the [**Identified Concerns**](https://github.com/fcobolanos/LitTraceAI_Evaluations#identified-concerns) subsection. These exploratory observations warrant further investigation rather than establishing definitive limitations of AI systems.
 
 **Questions for further research:**
 
@@ -342,7 +336,7 @@ Furthermore, the educational value of learning and teaching tools may depend not
 
 ### 3. Interaction Design
 
-Interaction design examines how researchers can guide literature review generation and subsequently inspect, verify, explore, and refine generated content.
+Interaction design examines how researchers guide, explore, question, and refine generated literature reviews through pre-generation and post-generation mechanisms.
 
 The findings suggest two complementary interaction phases, summarised in the following table.
 
@@ -371,7 +365,7 @@ Importantly, **pre-generation interaction alone is insufficient to establish mea
 
 ### 4. Verifiability
 
-The expert evaluation identified **verifiability as a fundamental requirement for AILR tools**, enabling researchers to inspect the relationship between generated content and its supporting evidence.
+Verifiability examines how researchers assess the evidential basis of generated literature reviews, including the relationship between individual statements and their supporting sources. The expert evaluation identified it as a fundamental requirement for AILR tools.
 
 The findings suggest two complementary levels of verifiability, summarised below.
 
@@ -523,9 +517,7 @@ Collectively, the eight research areas provide a preliminary basis for advancing
 
 ## ✅ Design Guidance Checklist
 
-The preliminary research agenda is accompanied by a practical checklist intended to support researchers and developers in identifying design considerations relevant to their systems.
-
-The checklist translates the proposed research areas into guidance that can be adopted, adapted, and extended according to different design purposes, research domains, and implementation contexts.
+The accompanying Design Guidance Checklist translates the research agenda into practical considerations for researchers and developers.
 
 [**Download the Design Guidance Checklist**](./Guidance%20Resources/Checklist_Guidance_for_AI-Assisted_Literature_Review_Tools.xlsx)
 
